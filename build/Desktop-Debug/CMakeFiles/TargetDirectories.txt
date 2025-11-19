@@ -1,0 +1,7 @@
+/benutzer/student/Praktikum_4/build/Desktop-Debug/CMakeFiles/Praktikum_4.dir
+/benutzer/student/Praktikum_4/build/Desktop-Debug/CMakeFiles/edit_cache.dir
+/benutzer/student/Praktikum_4/build/Desktop-Debug/CMakeFiles/rebuild_cache.dir
+/benutzer/student/Praktikum_4/build/Desktop-Debug/CMakeFiles/list_install_components.dir
+/benutzer/student/Praktikum_4/build/Desktop-Debug/CMakeFiles/install.dir
+/benutzer/student/Praktikum_4/build/Desktop-Debug/CMakeFiles/install/local.dir
+/benutzer/student/Praktikum_4/build/Desktop-Debug/CMakeFiles/install/strip.dir
